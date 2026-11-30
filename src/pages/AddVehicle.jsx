@@ -11,7 +11,8 @@ function AddVehicle() {
    name: "",
    brand: "",
    image: "",
-   description: ""
+   description: "",
+   pricePerDay: null,
  });
 
  function handleChange(e) {
@@ -61,6 +62,14 @@ function AddVehicle() {
        placeholder="Image URL"
        onChange={handleChange}
      />
+
+     <input
+       type="number"
+       name="pricePerDay"
+       placeholder="Price"
+       onChange={handleChange}
+     />
+
 
      <textarea
        name="description"

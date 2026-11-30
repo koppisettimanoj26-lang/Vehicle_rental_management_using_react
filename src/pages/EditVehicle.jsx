@@ -82,6 +82,12 @@ function EditVehicle() {
        value={formData.image}
        onChange={handleChange}
      />
+     <input
+       type="number"
+       name="price"
+       value={formData.price}
+       onChange={handleChange}
+     />
 
      <textarea
        name="description"
