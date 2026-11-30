@@ -150,7 +150,7 @@ function handleBooking(e) {
         <div>
           <h2>{vehicle.name}</h2>
           <p>{vehicle.brand}</p>
-          <h3>₹{vehicle.price} / day</h3>
+          <h3>₹{vehicle.pricePerDay} / day</h3>
         </div>
 
       </div>

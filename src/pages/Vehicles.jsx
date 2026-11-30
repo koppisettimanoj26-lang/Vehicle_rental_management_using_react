@@ -3,6 +3,8 @@ import api from "../services/api";
 import VehicleCard from "../components/VehicleCard";
 import { Link } from "react-router-dom";
 import { toast } from "react-toastify";
+import { useNavigate } from "react-router-dom";
+
 function Vehicles() {
  const [vehicles, setVehicles] =
    useState([]);
@@ -18,8 +20,10 @@ function Vehicles() {
   const [sort, setSort] =
   useState("");
 
+  const navigate = useNavigate();
+
   const user = JSON.parse(
-    localStorage.getItem("user")
+    sessionStorage.getItem("user")
   );
 
 
@@ -38,6 +42,10 @@ function Vehicles() {
    } catch (error) {
      toast.error("Failed to load vehicle!");
    }
+ }
+
+ async function editProduct(id){
+  navigate(`/editvehicles/${id}`);
  }
 
  async function deleteProduct(id) {
@@ -181,6 +189,7 @@ if (sort === "low") {
           key={vehicle.id}
           vehicle={vehicle}
           onDelete = {deleteProduct}
+          onEdit={editProduct}
          />
        ))}
      </div>
