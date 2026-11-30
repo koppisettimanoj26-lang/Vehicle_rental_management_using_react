@@ -105,13 +105,13 @@ function Login() {
             <div className="demo-account">
               <h4>Admin Account</h4>
               <p><strong>Email:</strong> admin@gmail.com</p>
-              <p><strong>Password:</strong> Admin@123</p>
+              <p><strong>Password:</strong> admin123</p>
             </div>
 
             <div className="demo-account">
               <h4>User Account</h4>
-              <p><strong>Email:</strong> user@gmail.com</p>
-              <p><strong>Password:</strong> User@123</p>
+              <p><strong>Email:</strong> manoj@gmail.com</p>
+              <p><strong>Password:</strong> manoj123</p>
             </div>
           </div>
 
