@@ -1,10 +1,10 @@
-🚗 TAJ TRAVELS – Vehicle Rental Management System
+🚗 **TAJ TRAVELS – Vehicle Rental Management System**
 
 A React-based Vehicle Rental Management System designed to make vehicle browsing and booking simple and convenient. Users can explore available vehicles, manage their wishlists, book vehicles, and track their booking history. Admins can manage vehicle listings and monitor bookings.
 
-🌟 Features
+🌟 **Features**
 
-👤 User Features
+👤 **User Features**
 
 User Registration and Login.
 
@@ -22,7 +22,7 @@ View personal booking history.
 
 Logout functionality.
 
-🔐 Admin Features
+🔐 **Admin Features**
 
 Admin-specific access and functionalities.
 
@@ -34,7 +34,7 @@ Manage vehicle listings.
 
 View all customer bookings.
 
-🎨 UI Features
+🎨 **UI Features**
 
 Responsive and user-friendly interface.
 
@@ -44,7 +44,7 @@ Toast notifications for user feedback.
 
 Dynamic wishlist and booking counts.
 
-🛠️ Technologies Used
+🛠️ **Technologies Used**
 
 Technology
 
@@ -86,7 +86,7 @@ React Toastify
 
 Notifications
 
-📂 Project Structure
+📂 **Project Structure**
 
 vehicle_rental/
 │
@@ -144,7 +144,7 @@ Open your browser and visit:
 
 http://localhost:5173
 
-🔑 User Roles
+🔑**User Roles**
 
 User:
 
@@ -164,7 +164,7 @@ Manage vehicle listings.
 
 View all bookings.
 
-🚀 Future Enhancements
+🚀 **Future Enhancements**
 
 Online payment gateway integration.
 
@@ -178,7 +178,7 @@ Customer reviews and ratings.
 
 Deployment with a production backend.
 
-👨‍💻 Developer
+👨‍💻 **Developer**
 
 Manoj Kumar
 
