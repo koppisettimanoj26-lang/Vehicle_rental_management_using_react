@@ -1,11 +1,21 @@
+<<<<<<< HEAD
 # TAJ TRAVELS
 ### Vehicle Rental Management System
+=======
+🚗 **TAJ TRAVELS – Vehicle Rental Management System**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 TAJ TRAVELS is a web-based Vehicle Rental Management System developed using React.js to simplify the process of browsing, booking, and managing rental vehicles.
 
+<<<<<<< HEAD
 The application provides a user-friendly platform where customers can explore vehicles, manage their wishlists, make bookings, and track their booking history. It also includes administrative functionalities for managing vehicle listings and monitoring customer bookings.
 
 The project focuses on implementing practical frontend development concepts, state management, user authentication, API integration, and role-based application functionality.
+=======
+🌟 **Features**
+
+👤 **User Features**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 ---
 
@@ -23,7 +33,11 @@ These challenges create an opportunity to develop a centralized web application 
 
 TAJ TRAVELS provides an interactive vehicle rental platform that brings essential rental operations into a single application.
 
+<<<<<<< HEAD
 The application allows customers to register, log in, explore available vehicles, add vehicles to their wishlists, and make rental bookings by selecting pickup and return dates.
+=======
+🔐 **Admin Features**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 Administrators have access to dedicated functionalities for adding vehicles, updating vehicle information, and monitoring customer bookings.
 
@@ -35,7 +49,11 @@ The primary objective is to provide a convenient and organized vehicle rental ex
 
 ---
 
+<<<<<<< HEAD
 ## 3. Key Features
+=======
+🎨 **UI Features**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 ### User Management
 - User registration and login.
@@ -64,12 +82,16 @@ The primary objective is to provide a convenient and organized vehicle rental ex
 - Maintain user-specific wishlist information.
 - Display wishlist item counts.
 
+<<<<<<< HEAD
 ### Administrative Management
 - Add new vehicles.
 - Update existing vehicle information.
 - Manage vehicle listings.
 - View customer booking records.
 - Access administrative functionalities through role-based authorization.
+=======
+🛠️ **Technologies Used**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 ---
 
@@ -179,7 +201,11 @@ The application follows a modular architecture that separates the frontend, back
 
 ## 6. Core Application Workflows
 
+<<<<<<< HEAD
 ### User Registration and Authentication
+=======
+📂 **Project Structure**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 The registration process includes email verification to improve account registration security.
 
@@ -403,7 +429,11 @@ Default URL:
 http://localhost:5173
 ```
 
+<<<<<<< HEAD
 Ensure that the frontend API configuration points to the correct backend URL.
+=======
+🔑**User Roles**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 ---
 
@@ -423,7 +453,11 @@ Developing this project provided practical experience in handling frontend appli
 
 **Approach:** Developed authentication API endpoints using FastAPI, password hashing, OTP generation, and email delivery through SMTP.
 
+<<<<<<< HEAD
 ### API Integration
+=======
+🚀 **Future Enhancements**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 **Challenge:** Connecting frontend components with backend endpoints and handling API responses and validation errors.
 
@@ -437,12 +471,17 @@ Developing this project provided practical experience in handling frontend appli
 
 ### Booking Calculations
 
+<<<<<<< HEAD
 **Challenge:** Calculating rental duration and total rental cost based on customer-selected dates.
+=======
+👨‍💻 **Developer**
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
 
 **Approach:** Implemented date-based rental calculations and booking data management.
 
 ---
 
+<<<<<<< HEAD
 ## 10. Current Limitations
 
 - Real-time vehicle availability synchronization requires further implementation.
@@ -478,3 +517,6 @@ The following enhancements can further improve the application:
 - Validate incoming API requests.
 - Restrict administrative operations to authorized users.
 - Configure
+=======
+⭐ If you find this project useful, consider giving it a star!
+>>>>>>> 4ac86beea875e38e3fa3488ef97ab3238324761a
