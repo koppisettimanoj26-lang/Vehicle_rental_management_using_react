@@ -1,11 +1,13 @@
 # TAJ TRAVELS
 ### Vehicle Rental Management System
 
-TAJ TRAVELS is a web-based Vehicle Rental Management System developed using React.js to simplify the process of browsing, booking, and managing rental vehicles.
+TAJ TRAVELS is a React-based Vehicle Rental Management System designed to simplify vehicle browsing, wishlist management, and rental booking operations through an interactive web application.
 
-The application provides a user-friendly platform where customers can explore vehicles, manage their wishlists, make bookings, and track their booking history. It also includes administrative functionalities for managing vehicle listings and monitoring customer bookings.
+The application provides a platform where users can explore available vehicles, view vehicle details, manage their wishlists, and track their booking history.
 
-The project focuses on implementing practical frontend development concepts, state management, user authentication, API integration, and role-based application functionality.
+It also includes administrative functionalities that allow administrators to manage vehicle listings and monitor customer bookings.
+
+The project focuses on building a modular frontend application using React, Redux Toolkit, React Router, and API integration.
 
 ---
 
@@ -13,25 +15,23 @@ The project focuses on implementing practical frontend development concepts, sta
 
 Traditional vehicle rental processes often involve manual booking procedures, limited access to vehicle information, and difficulties in managing customer reservations.
 
-Customers may need to contact rental providers directly to check vehicle availability, compare options, and manage their bookings.
+Customers may find it difficult to explore available vehicles, compare rental prices, and maintain their booking information in one place.
 
-Similarly, administrators require an organized system to maintain vehicle listings and monitor customer reservations.
+Similarly, administrators need an organized interface to manage vehicle listings and monitor customer bookings.
 
-These challenges create an opportunity to develop a centralized web application that simplifies vehicle browsing, booking, and rental management.
+These challenges create an opportunity to develop a centralized frontend application that simplifies vehicle exploration and rental management.
 
 ## 2. Proposed Solution
 
-TAJ TRAVELS provides an interactive vehicle rental platform that brings essential rental operations into a single application.
+TAJ TRAVELS provides an interactive web interface that brings essential vehicle rental operations into a single application.
 
-The application allows customers to register, log in, explore available vehicles, add vehicles to their wishlists, and make rental bookings by selecting pickup and return dates.
+Users can register, log in, browse available vehicles, view vehicle details, add vehicles to their wishlists, and make rental bookings by selecting pickup and return dates.
 
-Administrators have access to dedicated functionalities for adding vehicles, updating vehicle information, and monitoring customer bookings.
+Administrators can access dedicated interfaces to add new vehicles, update existing vehicle information, and view customer bookings.
 
-The application is developed using React.js, with Redux Toolkit for centralized state management, React Router for navigation, and Axios for API communication.
+The application is developed using React.js with Redux Toolkit for centralized state management, React Router for navigation, and Axios for API communication.
 
-The backend authentication module uses FastAPI and MySQL, with email-based OTP verification for account registration.
-
-The primary objective is to provide a convenient and organized vehicle rental experience through a structured web application.
+The objective is to deliver a user-friendly and organized vehicle rental experience through a responsive frontend application.
 
 ---
 
@@ -39,37 +39,43 @@ The primary objective is to provide a convenient and organized vehicle rental ex
 
 ### User Management
 - User registration and login.
-- Email-based OTP verification.
-- User authentication and session management.
+- User session management.
+- Role-based navigation.
 - Logout functionality.
-- Role-based access for users and administrators.
 
 ### Vehicle Exploration
-- Browse available rental vehicles.
-- View individual vehicle details.
-- Explore vehicle information and rental prices.
-- Navigate between different application sections.
+- Browse available vehicles.
+- View detailed vehicle information.
+- Display vehicle rental prices.
+- Navigate between vehicle listings and detail pages.
 
 ### Booking Management
-- Book vehicles by selecting pickup and return dates.
+- Select pickup and return dates.
 - Calculate rental duration.
-- Calculate the total rental amount.
+- Calculate total rental amount.
+- Create vehicle bookings.
 - View personal booking history.
 - Display booking information based on user roles.
-- Allow administrators to monitor customer bookings.
 
 ### Wishlist Management
 - Add vehicles to the wishlist.
 - Remove vehicles from the wishlist.
 - Maintain user-specific wishlist information.
-- Display wishlist item counts.
+- Display dynamic wishlist counts.
 
-### Administrative Management
-- Add new vehicles.
-- Update existing vehicle information.
-- Manage vehicle listings.
+### Admin Management
+- Add new vehicle listings.
+- Edit existing vehicle information.
+- Manage vehicle details.
 - View customer booking records.
-- Access administrative functionalities through role-based authorization.
+- Provide administrator-specific navigation and functionality.
+
+### User Interface
+- Component-based React architecture.
+- Responsive page layouts.
+- Interactive navigation.
+- Toast notifications for user feedback.
+- Dynamic rendering based on application state.
 
 ---
 
@@ -79,34 +85,27 @@ The primary objective is to provide a convenient and organized vehicle rental ex
 
 | Technology | Purpose |
 |---|---|
-| React.js | Builds the interactive user interface. |
+| React.js | Builds reusable and interactive UI components. |
 | JavaScript (ES6+) | Implements application logic and interactions. |
-| HTML5 | Defines the structure of application pages. |
+| HTML5 | Defines the structure of web pages. |
 | CSS3 | Handles styling and responsive layouts. |
 | Vite | Provides frontend development and build tooling. |
-| React Router DOM | Manages client-side navigation and routing. |
-| Redux Toolkit | Provides centralized application state management. |
+
+### State Management and Navigation
+
+| Technology | Purpose |
+|---|---|
+| Redux Toolkit | Manages centralized application state. |
+| React Router DOM | Handles client-side routing and navigation. |
+| Session Storage | Maintains user session information. |
+
+### API Integration and Notifications
+
+| Technology | Purpose |
+|---|---|
 | Axios | Handles HTTP requests and API communication. |
-| React Toastify | Displays application notifications and feedback. |
-
-### Backend
-
-| Technology | Purpose |
-|---|---|
-| Python | Implements backend application logic. |
-| FastAPI | Provides REST API endpoints and request handling. |
-| Pydantic | Validates incoming request data. |
-| Uvicorn | Runs the FastAPI application. |
-| MySQL Connector | Enables communication between Python and MySQL. |
-| pwdlib | Supports secure password hashing. |
-| SMTP | Handles email-based OTP delivery. |
-
-### Database
-
-| Technology | Purpose |
-|---|---|
-| MySQL | Stores relational application data. |
-| SQL | Used for database queries and data management. |
+| React Toastify | Displays notifications and application feedback. |
+| JSON Server | Provides mock REST API functionality during frontend development. |
 
 ### Development Tools
 
@@ -114,167 +113,143 @@ The primary objective is to provide a convenient and organized vehicle rental ex
 |---|---|
 | Visual Studio Code | Code development and debugging. |
 | Git | Version control. |
-| GitHub | Source code management and project hosting. |
-| Swagger UI | API testing and documentation. |
-
-JSON Server was also used during initial frontend development for mock REST API operations.
+| GitHub | Source code hosting and project management. |
+| npm | Package and dependency management. |
 
 ---
 
 ## 5. System Architecture
 
-The application follows a modular architecture that separates the frontend, backend, and database responsibilities.
+The application follows a component-based frontend architecture that separates UI components, application pages, state management, and API communication.
 
 ```text
-                  CUSTOMER / ADMIN
-                         |
+                    USER / ADMIN
                          |
                          v
-                   React Frontend
+                   React Application
                          |
-                         |
+                         v
                   React Router DOM
                          |
-                         |
-                  Redux Toolkit
-                         |
-                         |
-                    Axios API
-                         |
-                         v
-                   FastAPI Backend
-                         |
               +----------+----------+
               |                     |
               v                     v
-        Authentication         Application
-           Module              API Routes
-              |                     |
-              v                     v
-         OTP Verification     Business Logic
+          User Pages            Admin Pages
               |                     |
               +----------+----------+
                          |
                          v
-                       MySQL
+                   Redux Toolkit
                          |
                          v
-                  Database Records
+                    API Services
+                         |
+                         v
+                       Axios
+                         |
+                         v
+                  REST API / JSON
+                         |
+                         v
+                  Application Data
 ```
 
 ### Application Workflow
 
-1. Users access the application through the React frontend.
-2. New users register and complete email OTP verification.
-3. Registered users log in to access application functionalities.
-4. The frontend communicates with backend APIs through Axios.
-5. Users browse vehicles and manage their wishlists.
-6. Customers select rental dates and submit booking requests.
-7. Booking information is managed through the application's data services.
-8. Administrators manage vehicle listings and monitor bookings.
-
-*Note: The backend integration and data persistence should be described according to the currently connected API modules.*
+1. Users access the application through the React interface.
+2. React Router manages navigation between application pages.
+3. Users register or log in to access application functionalities.
+4. Redux Toolkit manages shared application state.
+5. Axios communicates with the configured REST API.
+6. Users browse vehicles and manage their wishlists.
+7. Customers submit booking information through the application.
+8. Administrators manage vehicle listings and view booking records.
 
 ---
 
 ## 6. Core Application Workflows
 
-### User Registration and Authentication
+### User Authentication
 
-The registration process includes email verification to improve account registration security.
+1. User navigates to the registration page.
+2. User enters the required registration details.
+3. Registration information is submitted through the API service.
+4. The user completes the OTP verification workflow.
+5. Verified users can log in.
+6. User session information is maintained using session storage.
+7. Users can log out to clear their active session.
 
-Workflow:
+### Vehicle Browsing
 
-1. User enters registration details.
-2. Frontend submits the registration request.
-3. Backend validates the submitted information.
-4. An OTP is generated and sent to the registered email address.
-5. User enters the received OTP.
-6. Backend verifies the OTP.
-7. After successful verification, the account becomes eligible for login.
+1. User opens the Vehicles page.
+2. Available vehicle information is displayed.
+3. User selects a vehicle.
+4. The application navigates to the corresponding vehicle details page.
+5. User can explore the vehicle information and rental price.
 
-Passwords are stored using secure password hashing rather than plain-text storage.
+### Vehicle Booking
 
-### Vehicle Booking Workflow
+1. User selects a vehicle.
+2. User enters pickup and return dates.
+3. The application calculates the rental duration.
+4. Total rental cost is calculated using the daily rental price.
+5. Booking information is submitted.
+6. The booking is displayed in the user's booking history.
 
-The booking module allows customers to reserve vehicles based on their rental requirements.
+### Wishlist Management
 
-Workflow:
+1. User selects a vehicle to add to the wishlist.
+2. Wishlist state is updated.
+3. The wishlist count is reflected in the navigation bar.
+4. User can access the wishlist page.
+5. User can remove previously added vehicles.
 
-1. User explores available vehicles.
-2. User selects a vehicle.
-3. Vehicle details and rental price are displayed.
-4. User selects pickup and return dates.
-5. Rental duration is calculated.
-6. Total rental cost is calculated.
-7. Booking information is submitted.
-8. The booking appears in the user's booking history.
+### Admin Management
 
-**Rental Amount Calculation:**
-
-```python
-rental_days = (return_date - pickup_date).days
-
-total_amount = rental_days * daily_price
-```
-
-The final implementation should also validate the selected dates and minimum rental duration.
-
-### Wishlist Workflow
-
-1. User browses the vehicle listings.
-2. User selects a vehicle to add to the wishlist.
-3. The selected vehicle is added to the user's wishlist.
-4. Wishlist information is maintained using application state.
-5. Users can remove vehicles whenever required.
-
-### Admin Workflow
-
-1. Administrator logs in with authorized access.
-2. Administrator accesses vehicle management functionality.
-3. New vehicles can be added.
-4. Existing vehicle information can be updated.
-5. Administrators can view customer booking records.
+1. Administrator logs in with an authorized account.
+2. Admin-specific navigation options become available.
+3. Administrator can add new vehicles.
+4. Existing vehicle information can be edited.
+5. Administrator can access customer booking records.
 
 ---
 
 ## 7. Project Folder Structure
 
-The project is organized into separate frontend and backend directories.
+The project is organized into reusable components, individual pages, Redux state management, and API service modules.
 
 ```text
 vehicle_rental/
 │
-├── frontend/
-│   ├── public/
-│   │
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── redux/
-│   │   │   └── slices/
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   └── index.css
-│   │
-│   ├── package.json
-│   └── vite.config.js
+├── public/
 │
-├── backend/
-│   ├── app/
-│   │   ├── routers/
-│   │   │   └── auth.py
-│   │   ├── main.py
-│   │   └── database.py
+├── src/
+│   ├── components/
 │   │
-│   ├── .env
-│   └── requirements.txt
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Vehicles.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Wishlist.jsx
+│   │   └── MyBookings.jsx
+│   │
+│   ├── redux/
+│   │   └── slices/
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
 │
+├── package.json
+├── vite.config.js
 └── README.md
 ```
 
-*This is a high-level representation. Actual directories and files may differ depending on the current implementation.*
+*Note: This is a high-level representation. Actual project directories may vary.*
 
 ---
 
@@ -282,13 +257,12 @@ vehicle_rental/
 
 ### Prerequisites
 
-Install the following software before running the application:
+Install the following software:
 
-- Node.js and npm.
-- Python 3.12 or a compatible version.
-- MySQL Server.
-- Visual Studio Code.
-- Git.
+- Node.js
+- npm
+- Git
+- Visual Studio Code
 
 ### Step 1: Clone the Repository
 
@@ -296,202 +270,134 @@ Install the following software before running the application:
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-Navigate to the project directory:
+### Step 2: Navigate to the Project Directory
 
 ```bash
 cd vehicle_rental
 ```
 
-### Step 2: Frontend Setup
-
-Navigate to the frontend directory:
-
-```bash
-cd frontend
-```
-
-Install the required dependencies:
+### Step 3: Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Step 3: Backend Setup
+### Step 4: Configure API Services
 
-Open another terminal and navigate to the backend directory:
+Configure the API base URL in the API service file according to the REST API or mock API being used.
 
-```bash
-cd backend
-```
-
-Create a Python virtual environment:
-
-```bash
-python -m venv project
-```
-
-Activate the environment on Windows:
-
-```bash
-project\Scripts\activate
-```
-
-Install the backend dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 4: Configure Environment Variables
-
-Create a `.env` file inside the backend directory and configure the required database and email settings.
-
-Example:
-
-```env
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=your_username
-DB_PASSWORD=your_password
-DB_NAME=vehicle_rental
-
-OTP_SECRET=your_secret_key
-
-SMTP_HOST=your_smtp_host
-SMTP_PORT=587
-SMTP_EMAIL=your_email
-SMTP_APP_PASSWORD=your_app_password
-```
-
-Use your own configuration values.
-
-**Important:** Never upload actual database passwords, SMTP credentials, or secret keys to GitHub.
-
-### Step 5: Start the Backend Server
-
-From the backend directory:
-
-```bash
-uvicorn app.main:app --reload
-```
-
-Backend URL:
-
-```text
-http://127.0.0.1:8000
-```
-
-API documentation:
-
-```text
-http://127.0.0.1:8000/docs
-```
-
-### Step 6: Start the Frontend
-
-From the frontend directory:
+### Step 5: Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open the local development URL displayed by Vite.
+### Step 6: Access the Application
 
-Default URL:
+Open the URL displayed in the terminal.
+
+Default Vite development URL:
 
 ```text
 http://localhost:5173
 ```
 
-Ensure that the frontend API configuration points to the correct backend URL.
+### Step 7: Start the Mock API (If Using JSON Server)
+
+Open another terminal in the project directory and run:
+
+```bash
+npx json-server --watch db.json --port 3000
+```
+
+The mock API will be available at:
+
+```text
+http://localhost:3000
+```
 
 ---
 
 ## 9. Challenges and Lessons Learned
 
-Developing this project provided practical experience in handling frontend application workflows and integrating backend services.
-
 ### State Management
 
-**Challenge:** Maintaining consistent application data across different pages, including wishlist and booking information.
+**Challenge:** Maintaining consistent wishlist and booking information across multiple pages.
 
-**Approach:** Used Redux Toolkit to organize application state and manage updates across components.
+**Approach:** Used Redux Toolkit to manage shared application state and simplify state updates.
 
-### Authentication and OTP Verification
+### Routing and Navigation
 
-**Challenge:** Implementing a registration process that verifies users through email before allowing login.
+**Challenge:** Managing navigation between different user and administrator pages.
 
-**Approach:** Developed authentication API endpoints using FastAPI, password hashing, OTP generation, and email delivery through SMTP.
+**Approach:** Implemented React Router DOM to organize application routes and provide role-based navigation.
 
 ### API Integration
 
-**Challenge:** Connecting frontend components with backend endpoints and handling API responses and validation errors.
+**Challenge:** Handling API requests, responses, and validation errors from the frontend.
 
-**Approach:** Used Axios for HTTP communication and implemented request handling in the frontend service layer.
+**Approach:** Used Axios to centralize API communication through a reusable service module.
 
-### Role-Based Functionality
+### Authentication and Session Management
 
-**Challenge:** Providing different functionalities for customers and administrators.
+**Challenge:** Maintaining user login information and controlling access to different application features.
 
-**Approach:** Implemented role-based application logic to control access to administrative features.
+**Approach:** Implemented login and registration workflows with session storage and role-based frontend navigation.
 
 ### Booking Calculations
 
-**Challenge:** Calculating rental duration and total rental cost based on customer-selected dates.
+**Challenge:** Calculating rental duration and total booking cost based on selected dates.
 
-**Approach:** Implemented date-based rental calculations and booking data management.
+**Approach:** Implemented JavaScript date calculations and dynamic rental amount calculations.
 
 ---
 
 ## 10. Current Limitations
 
-- Real-time vehicle availability synchronization requires further implementation.
-- Payment gateway integration is not currently included.
-- Advanced vehicle filtering and recommendation functionality can be improved.
-- Booking cancellation and modification workflows can be extended.
-- Production-level deployment and security configuration require additional work.
-- Backend integration should be completed and verified for all application modules.
+- Vehicle availability is not synchronized in real time.
+- Online payment functionality is not implemented.
+- Advanced vehicle filtering can be improved.
+- Booking cancellation and modification features can be extended.
+- Frontend access restrictions should be supported by backend authorization.
+- The application currently depends on the configured API or mock data service.
 
 ---
 
 ## 11. Future Improvements
 
-The following enhancements can further improve the application:
-
 - Integrate an online payment gateway.
-- Implement real-time vehicle availability tracking.
-- Introduce advanced search and filtering.
-- Add booking cancellation and modification.
-- Implement customer reviews and ratings.
-- Add automated booking confirmation emails.
-- Improve admin dashboard analytics.
+- Implement real-time vehicle availability.
+- Add advanced vehicle search and filtering.
+- Introduce booking cancellation and modification.
+- Add customer reviews and ratings.
+- Improve the admin dashboard.
+- Add vehicle comparison functionality.
 - Deploy the application to a production environment.
-- Expand automated testing for frontend and backend functionality.
+- Improve frontend testing and performance.
 
 ---
 
 ## 12. Security Considerations
 
-- Store passwords using secure password hashing.
-- Protect sensitive configuration using environment variables.
-- Exclude `.env` files from version control.
-- Validate incoming API requests.
-- Restrict administrative operations to authorized users.
-- Configure appropriate CORS policies.
-- Implement secure authentication and session management.
-- Avoid exposing sensitive user information in API responses.
+- Avoid storing passwords or sensitive credentials in frontend code.
+- Keep API configuration separate from application components.
+- Validate user inputs before submitting API requests.
+- Protect administrative operations through backend authorization.
+- Avoid exposing sensitive user information.
+- Use HTTPS in production.
+- Treat frontend role checks as a user-interface restriction, not a security boundary.
 
 ---
 
 ## 13. Project Status
 
-**Status:** Under Development
+**Status:** Frontend Development Completed
 
-TAJ TRAVELS provides a foundation for managing vehicle rental operations through a React-based web application.
+TAJ TRAVELS demonstrates the practical implementation of a vehicle rental frontend application using React.js.
 
-The project demonstrates practical implementation of component-based frontend development, centralized state management, user authentication, OTP verification, API communication, and vehicle booking workflows.
+The project covers component-based development, centralized state management, client-side routing, API integration, authentication workflows, wishlist management, and booking operations.
 
-Further improvements are planned to strengthen backend integration, vehicle availability management, application security, and production readiness.
+Future enhancements will focus on improving application functionality, user experience, and production readiness.
 
 ---
 
@@ -499,10 +405,10 @@ Further improvements are planned to strengthen backend integration, vehicle avai
 
 **Manoj Kumar**
 
-- GitHub: [koppisettimanoj26-lang](https://github.com/koppisettimanoj26-lang)
+GitHub: [koppisettimanoj26-lang](https://github.com/koppisettimanoj26-lang)
 
 **Project:** TAJ TRAVELS – Vehicle Rental Management System
 
 ---
 
-*Developed to demonstrate practical skills in React.js, Python, FastAPI, MySQL, REST API integration, and full-stack application development.*
+*Developed to demonstrate practical frontend development skills using React.js, Redux Toolkit, React Router, JavaScript, and REST API integration.*
